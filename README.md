@@ -19,5 +19,6 @@ Sebelum menjalankan aplikasi, pastikan package berikut sudah terinstal di R:
 2. shinydaahboard
 3. dplyr
 4. ggplot2
-install packages:
+   
+```r
 install.packages(c("shiny", "shinydashboard", "dplyr", "ggplot2"))
